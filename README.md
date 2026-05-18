@@ -1,6 +1,6 @@
-# SASS
+# SASS + Gulp
 
-Atividade de conversão de CSS para SASS (EBAC - FrontEnd M15).
+Atividade de conversão de CSS para SASS e automação com Gulp (EBAC - FrontEnd M15/M16).
 
 ## Estrutura
 
@@ -12,3 +12,10 @@ Atividade de conversão de CSS para SASS (EBAC - FrontEnd M15).
 - `scss/_responsive.scss`: media queries
 
 `styles.css` contém a versão compilada para uso direto no HTML.
+
+## Tarefas Gulp
+
+- `npm run sass`: compila SASS (`scss/main.scss`) para `styles.css`
+- `npm run images`: comprime imagens de `FrontEnd M16 - images(2)/images` para `dist/images`
+- `npm run scripts`: comprime JavaScript de `src/js` para `dist/js`
+- `npm run build`: executa todas as tarefas em paralelo
